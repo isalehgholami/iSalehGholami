@@ -28,10 +28,6 @@
 
 ### 👋 About Me
 
-<table>
-<tr>
-<td valign="top" width="55%">
-
 ```bash
 $ whoami
 moh-saleh-gholami
@@ -50,8 +46,6 @@ exploring: [Blockchain, Web3, Cloud-Native Architecture]
 $ ./contact --preferred telegram
 >> t.me/sgsoft  (or iSalehGholami@gmail.com)
 ```
-</td>
-<td valign="top" width="45%">
 
 - 🏢 Full-stack Software Engineer **@arsene-ir**, based in **Tehran, Iran** 🇮🇷
 - 🔭 Currently building **Persian-first RTL tooling** — [`rtl-md-persian`](https://github.com/isalehgholami/rtl-md-persian) & [`rtl-md-vscode`](https://github.com/isalehgholami/rtl-md-vscode)
@@ -62,10 +56,6 @@ $ ./contact --preferred telegram
 - 🐧 When I'm not shipping features, I'm ricing **Arch Linux** setups (`arch-pk-suite`)
 - 🌐 Languages: **Persian** · **English**
 - ⚡ Fun fact: I build tools that make **RTL (Persian/Arabic) writing** first-class on the web
-
-</td>
-</tr>
-</table>
 
 ---
 
