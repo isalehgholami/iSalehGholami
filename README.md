@@ -50,9 +50,6 @@ exploring: [Blockchain, Web3, Cloud-Native Architecture]
 $ ./contact --preferred telegram
 >> t.me/sgsoft  (or iSalehGholami@gmail.com)
 ```
-
-<p dir="rtl" align="right">سلام! من صالح‌ام 👋 — مهندس نرم‌افزار فول‌استک از تهران</p>
-
 </td>
 <td valign="top" width="45%">
 
